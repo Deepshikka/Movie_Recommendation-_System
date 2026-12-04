@@ -1,2 +1,14 @@
-# Movie_Recommendation-_System
-A movie recommendation system suggests movies to users based on their interests, preferences, and ratings using machine learning techniques.
+# Movie Recommendation System
+
+A beginner-friendly movie recommendation system using movie genres and cosine similarity.
+
+## Tech
+- Python
+- Pandas
+- Scikit-learn
+
+## Run
+```bash
+pip install -r requirements.txt
+python recommender.py
+```
